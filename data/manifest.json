@@ -420,9 +420,9 @@
       "file": "drives_2026.csv",
       "type": "drives",
       "season": 2026,
-      "rowCount": 17008,
-      "bytes": 4077669,
-      "pulledAt": "2026-11-15T00:34:09.027Z",
+      "rowCount": 17634,
+      "bytes": 4227237,
+      "pulledAt": "2026-11-15T13:27:28.905Z",
       "warnings": []
     },
     {
@@ -430,17 +430,17 @@
       "type": "games",
       "season": 2026,
       "rowCount": 888,
-      "bytes": 221111,
-      "pulledAt": "2026-11-15T00:44:36.318Z",
+      "bytes": 223327,
+      "pulledAt": "2026-11-15T13:27:19.797Z",
       "warnings": []
     },
     {
       "file": "lines_2026.csv",
       "type": "lines",
       "season": 2026,
-      "rowCount": 1517,
-      "bytes": 836996,
-      "pulledAt": "2026-11-15T00:44:39.704Z",
+      "rowCount": 1529,
+      "bytes": 841552,
+      "pulledAt": "2026-11-15T13:27:25.558Z",
       "warnings": []
     },
     {
@@ -448,10 +448,10 @@
       "type": "weather",
       "season": 2026,
       "rowCount": 888,
-      "bytes": 136226,
-      "pulledAt": "2026-11-15T00:47:32.560Z",
+      "bytes": 136136,
+      "pulledAt": "2026-11-15T13:31:29.818Z",
       "warnings": [
-        "54 games have missing weather (see missing_reason)."
+        "51 games have missing weather (see missing_reason)."
       ]
     }
   ]
