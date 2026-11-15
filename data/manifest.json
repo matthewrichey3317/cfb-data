@@ -431,7 +431,7 @@
       "season": 2026,
       "rowCount": 888,
       "bytes": 221111,
-      "pulledAt": "2026-11-15T00:34:01.303Z",
+      "pulledAt": "2026-11-15T00:44:36.318Z",
       "warnings": []
     },
     {
@@ -439,8 +439,8 @@
       "type": "lines",
       "season": 2026,
       "rowCount": 1517,
-      "bytes": 836966,
-      "pulledAt": "2026-11-15T00:34:05.769Z",
+      "bytes": 836996,
+      "pulledAt": "2026-11-15T00:44:39.704Z",
       "warnings": []
     },
     {
@@ -448,8 +448,8 @@
       "type": "weather",
       "season": 2026,
       "rowCount": 888,
-      "bytes": 136223,
-      "pulledAt": "2026-11-15T00:44:02.765Z",
+      "bytes": 136226,
+      "pulledAt": "2026-11-15T00:47:32.560Z",
       "warnings": [
         "54 games have missing weather (see missing_reason)."
       ]
