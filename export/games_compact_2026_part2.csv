@@ -199,7 +199,7 @@ game_id,season,week,season_type,kickoff_utc,completed,neutral_site,conference_ga
 401864542,2026,12,regular,2026-11-21T02:00:00Z,1,0,1,Wyoming,New Mexico,Mountain West,Mountain West,17,24,37.8,37.8,10.5,2,11,50,180,2,1,24,10,82,412,3,1,24
 401856748,2026,12,regular,2026-11-21T17:00:00Z,1,0,1,Florida,Vanderbilt,SEC,SEC,34,27,47.5,47.8,-13.5,2,10,74,401,3,2,27,10,67,333,2,4,27
 401856749,2026,12,regular,2026-11-21T17:00:00Z,1,0,0,Ole Miss,Wofford,SEC,Southern,59,17,60.3,60.3,-49.8,2,14,82,678,8,1,66,13,56,251,1,1,10
-401856866,2026,12,regular,2026-11-21T17:00:00Z,0,0,1,Kansas,BYU,Big 12,Big 12,,,46.5,49.8,4.8,2,,,,,,,,,,,,
+401856866,2026,12,regular,2026-11-21T17:00:00Z,1,0,1,Kansas,BYU,Big 12,Big 12,29,31,46.5,49.8,4.8,2,12,71,355,3,3,29,12,78,373,3,3,29
 401856867,2026,12,regular,2026-11-21T17:00:00Z,1,0,1,Cincinnati,Colorado,Big 12,Big 12,35,28,56.5,60.8,-3,2,11,72,509,5,0,35,12,55,432,4,0,28
 401858309,2026,12,regular,2026-11-21T17:00:00Z,1,0,1,Boston College,Syracuse,ACC,ACC,27,15,52.5,50.8,3,2,11,63,410,3,2,27,11,85,556,1,3,15
 401858310,2026,12,regular,2026-11-21T17:00:00Z,1,0,1,Georgia Tech,Wake Forest,ACC,ACC,29,50,55.8,57,22.3,2,11,59,440,4,0,29,12,70,567,7,0,50
@@ -209,59 +209,59 @@ game_id,season,week,season_type,kickoff_utc,completed,neutral_site,conference_ga
 401862831,2026,12,regular,2026-11-21T17:00:00Z,1,0,1,Army,East Carolina,American Athletic,American Athletic,6,10,45.5,43.3,-4.5,2,9,68,222,0,2,6,9,59,267,1,1,10
 401862834,2026,12,regular,2026-11-21T17:00:00Z,1,0,1,Navy,Memphis,American Athletic,American Athletic,38,34,68.5,65.5,1.5,2,15,66,459,5,1,38,15,75,504,4,2,34
 401862835,2026,12,regular,2026-11-21T17:00:00Z,1,0,1,Tulane,North Texas,American Athletic,American Athletic,28,24,56.5,58.8,7.5,2,12,51,388,4,0,28,12,83,474,3,1,24
-401858305,2026,12,regular,2026-11-21T17:30:00Z,0,0,1,Virginia,North Carolina,ACC,ACC,,,41.8,43.5,1.3,2,,,,,,,,,,,,
-401856750,2026,12,regular,2026-11-21T18:00:00Z,0,0,0,Mississippi State,Tennessee Tech,SEC,Southern,,,58,59.5,-29,2,,,,,,,,,,,,
-401856868,2026,12,regular,2026-11-21T18:00:00Z,0,0,1,West Virginia,Houston,Big 12,Big 12,,,71.5,71,6.5,2,,,,,,,,,,,,
-401871080,2026,12,regular,2026-11-21T18:00:00Z,0,0,1,Liberty,Western Kentucky,Conference USA,Conference USA,,,53.5,53,-18.3,2,,,,,,,,,,,,
-401856746,2026,12,regular,2026-11-21T19:00:00Z,0,0,0,Alabama,Chattanooga,SEC,Southern,,,56,58,-46.5,2,,,,,,,,,,,,
-401862832,2026,12,regular,2026-11-21T19:00:00Z,0,0,1,Tulsa,Charlotte,American Athletic,American Athletic,,,51.5,52.5,-22.5,2,,,,,,,,,,,,
-401871079,2026,12,regular,2026-11-21T19:00:00Z,0,0,1,Jacksonville State,Missouri State,Conference USA,Conference USA,,,52.8,53,-12.3,2,,,,,,,,,,,,
-401871081,2026,12,regular,2026-11-21T19:00:00Z,0,0,1,Sam Houston,Middle Tennessee,Conference USA,Conference USA,,,47.5,49.3,6.3,2,,,,,,,,,,,,
-401858527,2026,12,regular,2026-11-21T19:30:00Z,0,0,1,Illinois,Iowa,Big Ten,Big Ten,,,41.3,43,8.3,2,,,,,,,,,,,,
+401858305,2026,12,regular,2026-11-21T17:30:00Z,1,0,1,Virginia,North Carolina,ACC,ACC,41,24,42.3,43.5,1.3,2,11,61,474,5,2,41,11,87,564,3,1,24
+401856750,2026,12,regular,2026-11-21T18:00:00Z,1,0,0,Mississippi State,Tennessee Tech,SEC,Southern,34,16,58,59.5,-29,2,10,52,455,4,2,34,10,74,316,1,3,16
+401856868,2026,12,regular,2026-11-21T18:00:00Z,1,0,1,West Virginia,Houston,Big 12,Big 12,31,34,71.5,71,6.5,2,13,83,487,4,1,31,14,78,469,4,2,34
+401871080,2026,12,regular,2026-11-21T18:00:00Z,1,0,1,Liberty,Western Kentucky,Conference USA,Conference USA,45,14,53.5,53,-18.3,2,11,60,570,5,1,38,11,76,332,2,0,14
+401856746,2026,12,regular,2026-11-21T19:00:00Z,1,0,0,Alabama,Chattanooga,SEC,Southern,47,0,56,58,-46.5,2,10,73,536,6,1,45,10,36,76,0,0,0
+401862832,2026,12,regular,2026-11-21T19:00:00Z,1,0,1,Tulsa,Charlotte,American Athletic,American Athletic,42,14,51.5,52.5,-22.5,2,14,68,473,6,0,42,14,60,239,2,0,14
+401871079,2026,12,regular,2026-11-21T19:00:00Z,1,0,1,Jacksonville State,Missouri State,Conference USA,Conference USA,25,20,52.8,53,-12.3,2,11,62,344,3,1,25,11,72,330,2,2,20
+401871081,2026,12,regular,2026-11-21T19:00:00Z,1,0,1,Sam Houston,Middle Tennessee,Conference USA,Conference USA,28,31,47.5,49.3,6,2,13,68,315,4,0,28,14,67,413,3,1,24
+401858527,2026,12,regular,2026-11-21T19:30:00Z,1,0,1,Illinois,Iowa,Big Ten,Big Ten,17,34,42.3,43,7.8,2,11,57,371,2,1,17,11,81,396,3,2,27
 401862833,2026,12,regular,2026-11-21T19:30:00Z,0,0,1,Florida Atlantic,South Florida,American Athletic,American Athletic,,,62.8,67.8,2.5,2,,,,,,,,,,,,
-401869929,2026,12,regular,2026-11-21T19:30:00Z,0,0,1,App State,UL Monroe,Sun Belt,Sun Belt,,,50,50.5,-14,2,,,,,,,,,,,,
-401869946,2026,12,regular,2026-11-21T20:00:00Z,0,0,1,Louisiana,Coastal Carolina,Sun Belt,Sun Belt,,,48.8,50.8,-10.3,2,,,,,,,,,,,,
-401871077,2026,12,regular,2026-11-21T20:00:00Z,0,0,1,New Mexico State,Delaware,Conference USA,Conference USA,,,53.5,53.5,2.5,2,,,,,,,,,,,,
-401871078,2026,12,regular,2026-11-21T20:00:00Z,0,0,1,Kennesaw State,Florida International,Conference USA,Conference USA,,,44.5,43.8,-2,2,,,,,,,,,,,,
-401856747,2026,12,regular,2026-11-21T20:30:00Z,0,0,0,Auburn,Samford,SEC,Southern,,,59.5,59.5,-48.5,2,,,,,,,,,,,,
-401856754,2026,12,regular,2026-11-21T20:30:00Z,0,0,1,Tennessee,LSU,SEC,SEC,,,46,51.8,1.5,2,,,,,,,,,,,,
-401856755,2026,12,regular,2026-11-21T20:30:00Z,0,0,1,Texas,Arkansas,SEC,SEC,,,46.5,47.8,-18.5,2,,,,,,,,,,,,
-401856871,2026,12,regular,2026-11-21T20:30:00Z,0,0,1,Baylor,Texas Tech,Big 12,Big 12,,,57.5,56.3,5.5,2,,,,,,,,,,,,
-401858304,2026,12,regular,2026-11-21T20:30:00Z,0,0,1,Florida State,NC State,ACC,ACC,,,56.5,54.8,-10.5,2,,,,,,,,,,,,
-401858528,2026,12,regular,2026-11-21T20:30:00Z,0,0,1,Michigan,UCLA,Big Ten,Big Ten,,,36.3,40.8,3.5,2,,,,,,,,,,,,
-401858532,2026,12,regular,2026-11-21T20:30:00Z,0,0,1,Penn State,Rutgers,Big Ten,Big Ten,,,48.5,50.3,-24.8,2,,,,,,,,,,,,
-401858535,2026,12,regular,2026-11-21T20:30:00Z,0,0,1,Washington,Indiana,Big Ten,Big Ten,,,44.5,43.8,9.3,2,,,,,,,,,,,,
-401861968,2026,12,regular,2026-11-21T20:30:00Z,0,0,0,UConn,Old Dominion,FBS Independents,Sun Belt,,,48.3,48,-14,2,,,,,,,,,,,,
-401856752,2026,12,regular,2026-11-21T20:45:00Z,0,0,1,Oklahoma,Texas A&M,SEC,SEC,,,36.8,45,-7,2,,,,,,,,,,,,
-401864543,2026,12,regular,2026-11-21T21:00:00Z,0,0,1,North Dakota State,Northern Illinois,Mountain West,Mountain West,,,46.5,47,-26,2,,,,,,,,,,,,
-401869953,2026,12,regular,2026-11-21T21:00:00Z,0,0,1,Troy,Georgia Southern,Sun Belt,Sun Belt,,,47.5,48.3,8.3,2,,,,,,,,,,,,
-401869958,2026,12,regular,2026-11-21T21:00:00Z,0,0,1,Marshall,Georgia State,Sun Belt,Sun Belt,,,56.3,57.8,-3.3,2,,,,,,,,,,,,
-401871101,2026,12,regular,2026-11-21T21:00:00Z,0,0,1,Southern Miss,South Alabama,Sun Belt,Sun Belt,,,65.3,63,4.8,2,,,,,,,,,,,,
-401860920,2026,12,regular,2026-11-21T23:00:00Z,0,0,1,Texas State,Washington State,Pac-12,Pac-12,,,61.3,59,-13.5,2,,,,,,,,,,,,
-401858534,2026,12,regular,2026-11-21T23:15:00Z,0,0,1,USC,Maryland,Big Ten,Big Ten,,,57,57,-17.5,2,,,,,,,,,,,,
-401856865,2026,12,regular,2026-11-22T00:00:00Z,0,0,1,Kansas State,Arizona,Big 12,Big 12,,,53.5,51.5,10,2,,,,,,,,,,,,
-401858302,2026,12,regular,2026-11-22T00:00:00Z,0,0,1,Miami,Virginia Tech,ACC,ACC,,,61.3,58.8,-20.5,2,,,,,,,,,,,,
-401864544,2026,12,regular,2026-11-22T00:00:00Z,0,0,1,San José State,UNLV,Mountain West,Mountain West,,,47.8,48,6.5,2,,,,,,,,,,,,
-401869938,2026,12,regular,2026-11-22T00:00:00Z,0,0,1,Louisiana Tech,Arkansas State,Sun Belt,Sun Belt,,,54.8,51.8,-14.8,2,,,,,,,,,,,,
-401856751,2026,12,regular,2026-11-22T00:30:00Z,0,0,1,Missouri,Kentucky,SEC,SEC,,,49.5,49,-4.8,2,,,,,,,,,,,,
-401856753,2026,12,regular,2026-11-22T00:30:00Z,0,0,1,South Carolina,Georgia,SEC,SEC,,,51.5,50.8,14.5,2,,,,,,,,,,,,
-401858306,2026,12,regular,2026-11-22T00:30:00Z,0,0,1,Louisville,Pittsburgh,ACC,ACC,,,50.5,51,-11.8,2,,,,,,,,,,,,
-401858307,2026,12,regular,2026-11-22T00:30:00Z,0,0,0,Notre Dame,SMU,FBS Independents,ACC,,,55.5,56.8,-20.5,2,,,,,,,,,,,,
-401858308,2026,12,regular,2026-11-22T00:30:00Z,0,0,1,California,Stanford,ACC,ACC,,,55.3,55.5,2.8,2,,,,,,,,,,,,
-401860918,2026,12,regular,2026-11-22T00:30:00Z,0,0,1,Fresno State,Colorado State,Pac-12,Pac-12,,,66.8,62.8,-20.5,2,,,,,,,,,,,,
-401862836,2026,12,regular,2026-11-22T01:00:00Z,0,0,1,UAB,UTSA,American Athletic,American Athletic,,,49.5,52.8,4,2,,,,,,,,,,,,
-401856872,2026,12,regular,2026-11-22T02:00:00Z,0,0,1,TCU,Utah,Big 12,Big 12,,,46.5,45.5,8.5,2,,,,,,,,,,,,
+401869929,2026,12,regular,2026-11-21T19:30:00Z,1,0,1,App State,UL Monroe,Sun Belt,Sun Belt,17,16,50,50.5,-14,2,12,77,348,1,1,10,11,64,257,2,1,16
+401869946,2026,12,regular,2026-11-21T20:00:00Z,1,0,1,Louisiana,Coastal Carolina,Sun Belt,Sun Belt,38,24,49.3,50.8,-10.3,2,11,56,359,4,1,31,14,72,323,3,1,24
+401871077,2026,12,regular,2026-11-21T20:00:00Z,1,0,1,New Mexico State,Delaware,Conference USA,Conference USA,30,42,53.5,53.5,2,2,11,64,416,4,1,30,12,74,497,6,0,42
+401871078,2026,12,regular,2026-11-21T20:00:00Z,1,0,1,Kennesaw State,Florida International,Conference USA,Conference USA,35,24,44.5,43.8,-2,2,10,65,436,5,0,35,9,63,301,3,1,26
+401856747,2026,12,regular,2026-11-21T20:30:00Z,1,0,0,Auburn,Samford,SEC,Southern,59,17,59.5,59.5,-48.5,2,13,62,631,8,1,59,12,76,297,2,1,17
+401856754,2026,12,regular,2026-11-21T20:30:00Z,1,0,1,Tennessee,LSU,SEC,SEC,27,13,46,51.8,2,2,16,73,310,3,2,27,18,75,260,0,2,12
+401856755,2026,12,regular,2026-11-21T20:30:00Z,1,0,1,Texas,Arkansas,SEC,SEC,45,3,46.5,47.8,-18.5,2,9,59,447,5,1,38,10,75,355,0,1,3
+401856871,2026,12,regular,2026-11-21T20:30:00Z,1,0,1,Baylor,Texas Tech,Big 12,Big 12,10,20,57.5,56.3,5,2,13,73,285,1,1,10,13,69,387,2,2,20
+401858304,2026,12,regular,2026-11-21T20:30:00Z,1,0,1,Florida State,NC State,ACC,ACC,10,28,56.5,54.8,-10.5,2,11,63,293,1,1,10,11,80,431,4,0,28
+401858528,2026,12,regular,2026-11-21T20:30:00Z,1,0,1,Michigan,UCLA,Big Ten,Big Ten,18,16,36.3,40.8,3.5,2,14,71,253,1,3,16,14,78,278,1,3,16
+401858532,2026,12,regular,2026-11-21T20:30:00Z,1,0,1,Penn State,Rutgers,Big Ten,Big Ten,24,25,48.5,50.3,-24.8,2,12,56,377,3,0,22,12,73,285,3,1,25
+401858535,2026,12,regular,2026-11-21T20:30:00Z,1,0,1,Washington,Indiana,Big Ten,Big Ten,27,24,44.5,43.8,9.3,2,14,77,533,3,2,27,15,69,392,2,1,24
+401861968,2026,12,regular,2026-11-21T20:30:00Z,1,0,0,UConn,Old Dominion,FBS Independents,Sun Belt,29,21,48.3,48,-14,2,11,73,446,3,3,29,12,68,382,3,0,21
+401856752,2026,12,regular,2026-11-21T20:45:00Z,1,0,1,Oklahoma,Texas A&M,SEC,SEC,28,7,36.8,45,-7,2,12,71,393,3,0,22,13,52,184,1,0,7
+401864543,2026,12,regular,2026-11-21T21:00:00Z,1,0,1,North Dakota State,Northern Illinois,Mountain West,Mountain West,31,25,46.5,47,-25.3,2,11,60,394,4,1,31,11,68,413,3,1,25
+401869953,2026,12,regular,2026-11-21T21:00:00Z,1,0,1,Troy,Georgia Southern,Sun Belt,Sun Belt,7,45,47.5,48.3,7.8,2,13,47,161,1,0,7,12,64,389,6,1,45
+401869958,2026,12,regular,2026-11-21T21:00:00Z,1,0,1,Marshall,Georgia State,Sun Belt,Sun Belt,28,27,56.5,57.8,-3,2,13,59,339,4,0,28,12,73,439,3,0,20
+401871101,2026,12,regular,2026-11-21T21:00:00Z,1,0,1,Southern Miss,South Alabama,Sun Belt,Sun Belt,35,40,65.3,63,5.5,2,13,61,366,5,0,35,12,81,522,5,2,40
+401860920,2026,12,regular,2026-11-21T23:00:00Z,0,0,1,Texas State,Washington State,Pac-12,Pac-12,,,61.5,59,-14,2,,,,,,,,,,,,
+401858534,2026,12,regular,2026-11-21T23:15:00Z,0,0,1,USC,Maryland,Big Ten,Big Ten,,,57.3,57,-18.8,2,,,,,,,,,,,,
+401856865,2026,12,regular,2026-11-22T00:00:00Z,0,0,1,Kansas State,Arizona,Big 12,Big 12,,,54.3,51.5,10,2,,,,,,,,,,,,
+401858302,2026,12,regular,2026-11-22T00:00:00Z,0,0,1,Miami,Virginia Tech,ACC,ACC,,,61.8,58.8,-21.3,2,,,,,,,,,,,,
+401864544,2026,12,regular,2026-11-22T00:00:00Z,0,0,1,San José State,UNLV,Mountain West,Mountain West,,,48.3,48,6.3,2,,,,,,,,,,,,
+401869938,2026,12,regular,2026-11-22T00:00:00Z,0,0,1,Louisiana Tech,Arkansas State,Sun Belt,Sun Belt,,,54.5,51.8,-15,2,,,,,,,,,,,,
+401856751,2026,12,regular,2026-11-22T00:30:00Z,0,0,1,Missouri,Kentucky,SEC,SEC,,,49.5,49,-4.5,2,,,,,,,,,,,,
+401856753,2026,12,regular,2026-11-22T00:30:00Z,0,0,1,South Carolina,Georgia,SEC,SEC,,,51.3,50.8,14.5,2,,,,,,,,,,,,
+401858306,2026,12,regular,2026-11-22T00:30:00Z,0,0,1,Louisville,Pittsburgh,ACC,ACC,,,50.3,51,-10.8,2,,,,,,,,,,,,
+401858307,2026,12,regular,2026-11-22T00:30:00Z,0,0,0,Notre Dame,SMU,FBS Independents,ACC,,,55.8,56.8,-20.5,2,,,,,,,,,,,,
+401858308,2026,12,regular,2026-11-22T00:30:00Z,0,0,1,California,Stanford,ACC,ACC,,,55.5,55.5,2.5,2,,,,,,,,,,,,
+401860918,2026,12,regular,2026-11-22T00:30:00Z,0,0,1,Fresno State,Colorado State,Pac-12,Pac-12,,,67.5,62.8,-20.3,2,,,,,,,,,,,,
+401862836,2026,12,regular,2026-11-22T01:00:00Z,0,0,1,UAB,UTSA,American Athletic,American Athletic,,,49.5,52.8,4.3,2,,,,,,,,,,,,
+401856872,2026,12,regular,2026-11-22T02:00:00Z,0,0,1,TCU,Utah,Big 12,Big 12,,,46.3,45.5,8,2,,,,,,,,,,,,
 401860925,2026,12,regular,2026-11-22T02:30:00Z,0,0,1,Boise State,San Diego State,Pac-12,Pac-12,,,60.8,62.5,-20.5,2,,,,,,,,,,,,
 401856870,2026,12,regular,2026-11-22T03:15:00Z,0,0,1,Arizona State,Oklahoma State,Big 12,Big 12,,,59.5,62.3,2.5,2,,,,,,,,,,,,
 401860919,2026,12,regular,2026-11-22T03:30:00Z,0,0,1,Oregon State,Utah State,Pac-12,Pac-12,,,51.3,50.5,-7,2,,,,,,,,,,,,
 401864541,2026,12,regular,2026-11-22T03:30:00Z,0,0,1,Nevada,Hawai'i,Mountain West,Mountain West,,,40.5,41.3,-7,2,,,,,,,,,,,,
-401866470,2026,13,regular,2026-11-25T00:00:00Z,0,0,1,Eastern Michigan,Kent State,Mid-American,Mid-American,,,,,,,,,,,,,,,,,,
-401866471,2026,13,regular,2026-11-25T00:00:00Z,0,0,1,Western Michigan,Miami (OH),Mid-American,Mid-American,,,,,,,,,,,,,,,,,,
+401866470,2026,13,regular,2026-11-25T00:00:00Z,0,0,1,Eastern Michigan,Kent State,Mid-American,Mid-American,,,46.5,46.5,-6.5,1,,,,,,,,,,,,
+401866471,2026,13,regular,2026-11-25T00:00:00Z,0,0,1,Western Michigan,Miami (OH),Mid-American,Mid-American,,,46.5,46.5,-7.5,1,,,,,,,,,,,,
 401856879,2026,13,regular,2026-11-27T01:00:00Z,0,0,1,Texas Tech,TCU,Big 12,Big 12,,,47.5,55.5,-10.5,1,,,,,,,,,,,,
-401856762,2026,13,regular,2026-11-27T17:00:00Z,0,0,1,Ole Miss,Mississippi State,SEC,SEC,,,57.5,56.5,-14.5,1,,,,,,,,,,,,
-401858536,2026,13,regular,2026-11-27T17:00:00Z,0,0,1,Iowa,Nebraska,Big Ten,Big Ten,,,38.5,38.5,-6.5,1,,,,,,,,,,,,
+401856762,2026,13,regular,2026-11-27T17:00:00Z,0,0,1,Ole Miss,Mississippi State,SEC,SEC,,,57.5,56.5,-19.5,1,,,,,,,,,,,,
+401858536,2026,13,regular,2026-11-27T17:00:00Z,0,0,1,Iowa,Nebraska,Big Ten,Big Ten,,,38.5,38.5,-6,1,,,,,,,,,,,,
 401862840,2026,13,regular,2026-11-27T17:00:00Z,0,0,1,UTSA,Tulsa,American Athletic,American Athletic,,,,,,,,,,,,,,,,,,
-401866472,2026,13,regular,2026-11-27T17:00:00Z,0,0,1,Akron,Buffalo,Mid-American,Mid-American,,,,,,,,,,,,,,,,,,
+401866472,2026,13,regular,2026-11-27T17:00:00Z,0,0,1,Akron,Buffalo,Mid-American,Mid-American,,,49.5,49.5,10,1,,,,,,,,,,,,
 401866473,2026,13,regular,2026-11-27T17:00:00Z,0,0,1,Ohio,Toledo,Mid-American,Mid-American,,,,,,,,,,,,,,,,,,
 401869930,2026,13,regular,2026-11-27T20:00:00Z,0,0,1,South Alabama,App State,Sun Belt,Sun Belt,,,,,,,,,,,,,,,,,,
 401856759,2026,13,regular,2026-11-27T20:30:00Z,0,0,0,Florida State,Florida,ACC,SEC,,,52.5,52.5,4.5,1,,,,,,,,,,,,
@@ -271,13 +271,13 @@ game_id,season,week,season_type,kickoff_utc,completed,neutral_site,conference_ga
 401856756,2026,13,regular,2026-11-28T00:30:00Z,0,0,1,Texas A&M,Texas,SEC,SEC,,,41.5,53.5,7.5,1,,,,,,,,,,,,
 401858544,2026,13,regular,2026-11-28T00:30:00Z,0,0,1,Wisconsin,Minnesota,Big Ten,Big Ten,,,,,,,,,,,,,,,,,,
 401856880,2026,13,regular,2026-11-28T02:00:00Z,0,0,1,Utah,West Virginia,Big 12,Big 12,,,,,,,,,,,,,,,,,,
-401856757,2026,13,regular,2026-11-28T05:00:00Z,0,0,1,Alabama,Auburn,SEC,SEC,,,50.5,53.5,-15.5,1,,,,,,,,,,,,
+401856757,2026,13,regular,2026-11-28T05:00:00Z,0,0,1,Alabama,Auburn,SEC,SEC,,,50.5,53.5,-14,1,,,,,,,,,,,,
 401856758,2026,13,regular,2026-11-28T05:00:00Z,0,0,1,Arkansas,LSU,SEC,SEC,,,,,,,,,,,,,,,,,,
 401856760,2026,13,regular,2026-11-28T05:00:00Z,0,0,0,Georgia,Georgia Tech,SEC,ACC,,,,,,,,,,,,,,,,,,
 401856761,2026,13,regular,2026-11-28T05:00:00Z,0,0,0,Kentucky,Louisville,SEC,ACC,,,54.5,54.5,-1.5,1,,,,,,,,,,,,
 401856764,2026,13,regular,2026-11-28T05:00:00Z,0,0,0,Clemson,South Carolina,ACC,SEC,,,53.5,53.5,-3,1,,,,,,,,,,,,
 401856765,2026,13,regular,2026-11-28T05:00:00Z,0,0,1,Vanderbilt,Tennessee,SEC,SEC,,,57.5,57.5,3,1,,,,,,,,,,,,
-401858312,2026,13,regular,2026-11-28T05:00:00Z,0,0,1,Wake Forest,Duke,ACC,ACC,,,52.5,52.5,-10.5,1,,,,,,,,,,,,
+401858312,2026,13,regular,2026-11-28T05:00:00Z,0,0,1,Wake Forest,Duke,ACC,ACC,,,55.5,52.5,-13.5,1,,,,,,,,,,,,
 401858316,2026,13,regular,2026-11-28T05:00:00Z,0,0,1,Stanford,SMU,ACC,ACC,,,,,,,,,,,,,,,,,,
 401858538,2026,13,regular,2026-11-28T05:00:00Z,0,0,1,Indiana,Purdue,Big Ten,Big Ten,,,,,,,,,,,,,,,,,,
 401858541,2026,13,regular,2026-11-28T05:00:00Z,0,0,1,Oregon,Washington,Big Ten,Big Ten,,,48.5,54.5,-12.5,1,,,,,,,,,,,,
@@ -289,7 +289,7 @@ game_id,season,week,season_type,kickoff_utc,completed,neutral_site,conference_ga
 401862842,2026,13,regular,2026-11-28T17:00:00Z,0,0,1,Charlotte,Navy,American Athletic,American Athletic,,,,,,,,,,,,,,,,,,
 401866474,2026,13,regular,2026-11-28T17:00:00Z,0,0,1,Ball State,Central Michigan,Mid-American,Mid-American,,,,,,,,,,,,,,,,,,
 401869954,2026,13,regular,2026-11-28T17:00:00Z,0,0,1,Georgia Southern,Louisiana Tech,Sun Belt,Sun Belt,,,,,,,,,,,,,,,,,,
-401858537,2026,13,regular,2026-11-28T17:30:00Z,0,0,1,Northwestern,Illinois,Big Ten,Big Ten,,,52.5,52.5,3.5,1,,,,,,,,,,,,
+401858537,2026,13,regular,2026-11-28T17:30:00Z,0,0,1,Northwestern,Illinois,Big Ten,Big Ten,,,47.5,52.5,-4.5,1,,,,,,,,,,,,
 401862837,2026,13,regular,2026-11-28T18:00:00Z,0,0,1,East Carolina,Florida Atlantic,American Athletic,American Athletic,,,,,,,,,,,,,,,,,,
 401870804,2026,13,regular,2026-11-28T18:00:00Z,0,0,1,Western Kentucky,Kennesaw State,Conference USA,Conference USA,,,,,,,,,,,,,,,,,,
 401871102,2026,13,regular,2026-11-28T18:00:00Z,0,0,1,UL Monroe,Marshall,Sun Belt,Sun Belt,,,,,,,,,,,,,,,,,,
